@@ -63,3 +63,6 @@ cd intern-assignment-04
   ./gradlew :composeApp:assembleDebug
   ``` 
 - APK будет находиться в: composeApp/build/outputs/apk/debug/composeApp-debug.apk
+## 🛠 Использованные ИИ-инструменты
+
+- **DeepSeek** — основной помощник в разработке, консультации по KMP, MVVM, тестированию и настройке проекта
