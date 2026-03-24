@@ -21,21 +21,22 @@
 
 ## 🖼 Скриншоты
 
-| Таймер | Секундомер |
-|--------|------------|
-| ![Таймер](screenshots/timer.) | ![Секундомер](screenshots/stopwatch.png) |
+| Таймер                            | Секундомер |
+|-----------------------------------|------------|
+| ![Таймер](screenshots/timer.jpeg) | ![Секундомер](screenshots/stopwatch.jpeg) |
 
 ---
 
 ## 🎥 Видео работы приложения
 
-[Смотреть видео](https://youtu.be/ВАША_ССЫЛКА)
+[Смотреть видео](
+https://youtube.com/shorts/hg2AeTGiS10?feature=share)
 
 ---
 
 ## 📦 Скачать APK
 
-[Скачать APK (GitHub Releases)](https://github.com/ВАШ_АККАУНТ/intern-assignment-04/releases/download/v1.0/app-debug.apk)
+[Скачать APK (GitHub Releases)](https://github.com/vlatimer/timer-stopwatch/releases/tag/v1.0)
 
 ---
 
@@ -43,7 +44,7 @@
 
 ### 1. Клонировать репозиторий
 ```bash
-git clone https://github.com/ВАШ_АККАУНТ/intern-assignment-04.git
+git https://github.com/vlatimer/timer-stopwatch.git
 cd intern-assignment-04
 ```
 
